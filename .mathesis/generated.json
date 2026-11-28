@@ -34,9 +34,9 @@
     "manuscript/sibling-checks.json": "eb726b0193e4d903fd34b88116beb1ed6e47fa0b41795e9d704901e648baf2a0",
     "manuscript/sibling_checks.py": "3519d0c098252d1425ce91a416c7115fa91d4755b38fb73b22a129bf0bd3fc2d",
     "manuscript/verify.py": "ffa6053715262da2c2fd5abd62911b1ced139a95a11654c97e313bbaebb4a6ed",
-    "paper.json": "eb9f21fb698c101c96602778805c76640530bb6c5dfaa047bd761cafb344227d",
+    "paper.json": "f0b8c9ea1171e496863d899a379f4a0f7893b27922498f3ac72283d94be77bce",
     "paper.pdf": "de5f192b8b296b253f8df518762050a1592300a0149b89ac5e9e5c0b784fcc48",
     "source.archive": "be95c03b061b6f7a275e595cd4b43cd3caf58c135b422f030c9995f8158107b7"
   },
-  "snapshot_identity": "690a25d57bedc3e7a09ea8e0a09ae0a7beefdecb1e2a98a64793d3631da76783"
+  "snapshot_identity": "aa5806eb6eba5bf722208ef90248ddb0652daef7c97e4f41ec3ddfb2cad70349"
 }

@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "oeis-a394697-toroidal-king-peak-entropy",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/oeis-a394697-toroidal-king-peak-entropy",
-  "site_url": "https://papers.trureturing.org/oeis-a394697-toroidal-king-peak-entropy/",
   "doi": "10.5281/zenodo.24407280",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/oeis-a394697-toroidal-king-peak-entropy",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/oeis-a394697-toroidal-king-peak-entropy/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "oeis-a394697-toroidal-king-peak-entropy"
 }
